@@ -1,0 +1,325 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Insomnia Practice
+meta:
+  id: wrk_39f17eb23eea4968ba491dd142073e99
+  created: 1797005646860
+  modified: 1797005888084
+  description: ""
+collection:
+  - url: https://jsonplaceholder.typicode.com/users
+    name: All Users
+    meta:
+      id: req_3669b0ea035c4c1b80b16bc148af1d1a
+      created: 1797005646939
+      modified: 1797005773614
+      isPrivate: false
+      description: ""
+      sortKey: -1797005646940
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://jsonplaceholder.typicode.com/users/2
+    name: One User
+    meta:
+      id: req_e68257a290f94d5fa0e0bd5e1c0e401e
+      created: 1797005791292
+      modified: 1797006535168
+      isPrivate: false
+      description: ""
+      sortKey: -1797005646890
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://jsonplaceholder.typicode.com/users/
+    name: Insert User
+    meta:
+      id: req_7aeb8e80facf4ba5b8c5e4e2b18e1afa
+      created: 1797006547488
+      modified: 1797006745175
+      isPrivate: false
+      description: ""
+      sortKey: -1797005646840
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"name": "Labubu Lafufu",
+        	"username": "theonly24kgold",
+        	"email": "theonly24kgoldlabubu@labubu.org"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://jsonplaceholder.typicode.com/users
+    name: E.1 Get Users
+    meta:
+      id: req_5f66dbcb81084cfd9c208f9a481f8ecc
+      created: 1797008699054
+      modified: 1797008751478
+      isPrivate: false
+      description: ""
+      sortKey: -1797008699054
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "\thttps://jsonplaceholder.typicode.com/users/99"
+    name: E.3 Get User 99
+    meta:
+      id: req_091b597c9952478f924a25135bba947c
+      created: 1797008778260
+      modified: 1797008926852
+      isPrivate: false
+      description: ""
+      sortKey: -1797007172997
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://jsonplaceholder.typicode.com/users/3
+    name: E.2 Get User 3
+    meta:
+      id: req_1678f58ae1a34901be7c611d370e0c6e
+      created: 1797008947452
+      modified: 1797008952574
+      isPrivate: false
+      description: ""
+      sortKey: -1797007936025.5
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://jsonplaceholder.typicode.com/users?username=Bret
+    name: E.4 Get User Bret
+    meta:
+      id: req_c8625d553bdd4f3db5bad015fd577341
+      created: 1797008965034
+      modified: 1797008968718
+      isPrivate: false
+      description: ""
+      sortKey: -1797006409968.5
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://jsonplaceholder.typicode.com/users
+    name: E.5 Post User
+    meta:
+      id: req_bab4dcdf5df14eef88d10fecae4070ea
+      created: 1797008989702
+      modified: 1797009008861
+      isPrivate: false
+      description: ""
+      sortKey: -1797006028454.25
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        { "name": "Your Name", 
+         "email": "you@example.com" }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://jsonplaceholder.typicode.com/users/1
+    name: E.7 Delete User 1
+    meta:
+      id: req_4a554e11c2e846f1b209d98c18d622c6
+      created: 1797009110542
+      modified: 1797009163672
+      isPrivate: false
+      description: ""
+      sortKey: -1797005837697.125
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://api.restful-api.dev/objects
+    name: E.8 Post laptop
+    meta:
+      id: req_fd8cc3290ed6473896669cdcddf0389e
+      created: 1797009256520
+      modified: 1797009329464
+      isPrivate: false
+      description: ""
+      sortKey: -1797009256520
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        { 
+        	"name": "My Laptop", 
+          "data": 
+         		{ "price": 100 } 
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://api.restful-api.dev/objects/ff808181a2289a8e01a2661a155a2c49
+    name: E.9 Get laptop
+    meta:
+      id: req_d2f06b1c860645a08c911101482a35d1
+      created: 1797009357849
+      modified: 1797009384579
+      isPrivate: false
+      description: ""
+      sortKey: -1797008977787
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        { 
+        	"name": "My Laptop", 
+          "data": 
+         		{ "price": 100 } 
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://api.restful-api.dev/objects/ff808181a2289a8e01a2661a155a2c49
+    name: E.10 Put laptop
+    meta:
+      id: req_dee1a149960a471d9fae72deb72a7881
+      created: 1797009407437
+      modified: 1797009424377
+      isPrivate: false
+      description: ""
+      sortKey: -1797008838420.5
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        { 
+        	"name": "My Old Laptop", 
+        	"data": 
+        	{ "price": 50 } 
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: https://api.restful-api.dev/objects/ff808181a2289a8e01a2661a155a2c49
+    name: E.11 Get laptop
+    meta:
+      id: req_beedcb772c564450bc603ad1dee420ca
+      created: 1797009441879
+      modified: 1797009441879
+      isPrivate: false
+      description: ""
+      sortKey: -1797008908103.75
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        { 
+        	"name": "My Laptop", 
+          "data": 
+         		{ "price": 100 } 
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_f626e345dc91c149406d752b701be60571f5ad28
+    created: 1797005646866
+    modified: 1797005646866
+environments:
+  name: Base Environment
+  meta:
+    id: env_f626e345dc91c149406d752b701be60571f5ad28
+    created: 1797005646863
+    modified: 1797005646863
+    isPrivate: false
